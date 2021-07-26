@@ -1,4 +1,4 @@
 Welcome to the MVS Homepage!
 
-
-{namespace}-{page}
+[[v1.0 Home]]
+[[v1.1 Home]]
