@@ -6,12 +6,4 @@ Select an agent version from the list below to see the reports.
 
 [[v2.4.5 Home]]
 
-[[v3.4.5 Home]]
-
-[[v4.4.5 Home]]
-
-[[v5.4.5 Home]]
-
-[[v6.4.5 Home]]
-
 
